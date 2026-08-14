@@ -1,0 +1,4 @@
+body { font-family: sans-serif; }
+nav { background-color: rgb(95, 158, 213); padding: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th,td { padding: 8px; border:1px solid #8590f7;}
